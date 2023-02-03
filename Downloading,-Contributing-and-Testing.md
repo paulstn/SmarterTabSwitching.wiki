@@ -1,6 +1,6 @@
 Simply clone or fork the repo to get a copy. If developing with intent to push changes, please develop on a non-main branch.
 
-See Running As an Extension for live tests. For running the automated test suite, do the following:
+See [Installing as an Extension](https://github.com/paulstn/SmarterTabSwitching/wiki/Installing-as-an-Extension) for live tests. For running the automated test suite, do the following:
 
 1. Install Node.js (can be installed from their website)
 2. Install Puppeteer: run the following in a terminal prompt:
