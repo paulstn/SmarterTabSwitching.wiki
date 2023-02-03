@@ -1,5 +1,5 @@
 Welcome to the SmarterTabSwitching wiki!
 
-Downloading, contributing, and testing
+[Downloading, Contributing, and Testing](https://github.com/paulstn/SmarterTabSwitching/wiki/Downloading,-Contributing-and-Testing)
 
-Installing as an Extension
+
