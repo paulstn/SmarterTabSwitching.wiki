@@ -2,7 +2,8 @@ Simply clone or fork the repo to get a copy. If developing with intent to push c
 
 See [Installing as an Extension](https://github.com/paulstn/SmarterTabSwitching/wiki/Installing-as-an-Extension) for live tests. For running the automated test suite, do the following:
 
-1. Install Node.js (can be installed from their website)
+1. Install Node.js (can be installed from their website here: https://nodejs.org/en/download/)
+2. When trying `node --version`, make sure you're on `v18.14.2`.
 2. Install Dependencies: run the following in a terminal prompt:
 `npm install`
 3. Run the tests: run the following in a terminal prompt in the root directory of the repository:
