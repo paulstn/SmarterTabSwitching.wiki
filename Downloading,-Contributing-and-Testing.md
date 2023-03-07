@@ -13,7 +13,7 @@ See [Installing as an Extension](https://github.com/paulstn/SmarterTabSwitching/
 > `node test/test.js`
 
 
-To add tests, use the Node.js testing suite and Puppeteer API to write tests (See Resources section for API links). We generally have one "test" per file, with subtests inheriting the same before and after action to install the extension. Some example code is laid out below:
+To add tests, use the Node.js testing suite and Puppeteer API to write tests (See [Resources](https://github.com/paulstn/SmarterTabSwitching/wiki/Various-Resources) section for API links). We generally have one "test" per file, with subtests inheriting the same before and after action to install the extension. Some example code is laid out below:
 ```
 test("Top level extension test", async (t) => {
     // declare a browser and service worker to be reused each test
